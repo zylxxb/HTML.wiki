@@ -105,20 +105,20 @@
    <html>
      <head>
       //引入css样式的两种方式：<style>标签， <link>标签
-      **<link rel="stylesheet" type="text/css" href="mystyle.css">**
-      **<style>**
-        **#id{}**
-        **.class**
-      **</style>**
-     </head>
+      <link rel="stylesheet" type="text/css" href="mystyle.css">
+      <style>
+        #id{}       
+       .class{}      
+      </style>     
+      </head>
      <body>
-       <div **id="" class=""**>
+       <div id="" class="">
        </div>
      </body>
-    ** <script src="_url_">**
-     **</script>**
-     **<script type="text/javascript">**
-     **</script>**
+     <script src="_url_">
+     </script>
+     <script type="text/javascript">
+     </script>   
    </html>
    ```
 
