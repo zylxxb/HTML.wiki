@@ -75,13 +75,13 @@
 7. 计算机输出标签：
 8. 引用标签：
 9. 头部标签
-
+### 三.常用HTML属性
 1. 背景颜色（Bgcolor）
    ``` 颜色不同书写方式；六进制数、RGB 值或颜色名
    <body bgcolor="#000000">
    <body bgcolor="rgb(0,0,0)">
    <body bgcolor="black"> 
-  ```### 三.常用HTML属性
+  ```
 2. 背景（Background）
    <body background="_url_">
 3. 边框（border）
