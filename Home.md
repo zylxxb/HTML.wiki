@@ -83,8 +83,10 @@
    <body bgcolor="black"> 
   ```
 2. 背景（Background）
+   ```
    <body background="_url_">
-3. 边框（border）
+   ```
+3. 边框（border）：多用于表格
 4. 样式（style）:设置width、height、color、background-color等属性值
    ```
    <html>
@@ -94,11 +96,11 @@
      </body>
    </html>
    ```
-### 三.HTML中块级元素和内联元素
+### 四.HTML中块级元素和内联元素
 1. 块级元素（block elment）：<div>, <h1>, <p>, <ul>, <table>等
 2. 内联（行类）元素（inline elment） ：<span>, <b>, <td>, <a>, <img>等
 
-### 四.HTML的类和id以及css样式以及javaScript脚本引入方式
+### 五.HTML的类和id以及css样式以及javaScript脚本引入方式
     ```
    <html>
      <head>
