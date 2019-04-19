@@ -87,6 +87,7 @@
    <body background="_url_">
    ```
 3. 边框（border）：多用于表格
+
 4. 样式（style）:设置width、height、color、background-color等属性值
    ```
    <html>
