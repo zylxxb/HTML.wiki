@@ -97,8 +97,8 @@
    </html>
    ```
 ### 四.HTML中块级元素和内联元素
-1. 块级元素（block element）：<div>,<h1>,<p>,<ul>,<table>等
-2. 内联（行类）元素（inline element）<span>,<b>,<td>,<a>,<img>等
+1. 块级元素（block element）：```<div>, <h1>, <p>, <ul>, <table>```等
+2. 内联（行类）元素（inline element）:```<span>, <b>, <td>, <a>, <img>```等
 ### 五.HTML的类和id以及css样式以及javaScript脚本引入方式
    ```
    <html>
