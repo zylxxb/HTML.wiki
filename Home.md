@@ -100,6 +100,8 @@
 1. 块级元素（block elment）：<div>,<h1>,<p>,<ul>,<table>等
 2. 内联（行类）元素（inline elment）<span>,<b>,<td>,<a>,<img>等
 
+***
+
 ### 五.HTML的类和id以及css样式以及javaScript脚本引入方式
    ```
    <html>
