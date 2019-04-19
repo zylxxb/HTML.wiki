@@ -12,9 +12,9 @@
    </html>
 ```
 ### 二.常用HTML标签（元素）
-1. 文本标签：(h1—h6)标题大小、p文本段落、span文本容器、br换行符、<!--**注释**-->
-2. 链接标签：<a href="_url_" name="_锚_" target="_blank(_跳转到新的标签页_)">https://www.baidu.com</a>
-3. 图像标签：<img src="_url_" alt="_替代文本(属性)_">
+1. 文本标签：```(<h1>—<h6>)标题大小、<p文>本段落、<span>文本容器、<br>换行符、<!--**注释**-->```
+2. 链接标签：```<a href="_url_" name="_锚_" target="_blank(_跳转到新的标签页_)">https://www.baidu.com</a>```
+3. 图像标签：```<img src="_url_" alt="_替代文本(属性)_">```
 4. 表格标签：
 ``` boder为表格边框属性，一个表格可以thead、thbody甚至tfoot构成
 <table border="1">
