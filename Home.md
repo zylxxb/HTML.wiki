@@ -142,7 +142,7 @@
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：submit.png)
  * 一般按钮
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：button.png)
-   HTML5 新增 type 输入类型：
+ * HTML5 新增 type 输入类型：
    ![](https://github.com/zylxxb/HTML/blob/master/html5输入类型.png)
 3. ```<select> 元素：下拉列表，<option> 表示列表项，添加 selected 属性表示默认首选项。```
    ```
