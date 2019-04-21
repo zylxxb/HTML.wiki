@@ -73,9 +73,13 @@
    </dl>  
    ```
 6. 格式化标签：
+   ![](https://github.com/zylxxb/HTML/blob/master/HTML文本格式化标签.png)
 7. 计算机输出标签：
+   ![](https://github.com/zylxxb/HTML/blob/master/HTML文本格式化标签.png)
 8. 引用标签：
+   ![](https://github.com/zylxxb/HTML/blob/master/HTML引用标签.png)
 9. 头部标签：
+   ![](https://github.com/zylxxb/HTML/blob/master/HTML头部标签.png)
 ### 三.常用HTML属性
 1. 背景颜色（Bgcolor）：颜色不同书写方式；六进制数、RGB 值或颜色名
    ```    
