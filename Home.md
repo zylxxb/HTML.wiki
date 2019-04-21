@@ -75,7 +75,7 @@
 6. 格式化标签：
    ![](https://github.com/zylxxb/HTML/blob/master/HTML文本格式化标签.png)
 7. 计算机输出标签：
-   ![](https://github.com/zylxxb/HTML/blob/master/HTML文本格式化标签.png)
+   ![](https://github.com/zylxxb/HTML/blob/master/HTML计算机输出标签.png)
 8. 引用标签：
    ![](https://github.com/zylxxb/HTML/blob/master/HTML引用标签.png)
 9. 头部标签：
