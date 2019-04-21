@@ -16,7 +16,6 @@
 2. 链接标签：```<a href="_url_" name="_锚_" target="_blank(_跳转到新的标签页_)">https://www.baidu.com</a>```
 3. 图像标签：```<img src="_url_" alt="_替代文本(属性)_">```
 4. 表格标签：
-![](file:///C:/Users/10613/Desktop/13.png)
 ``` boder为表格边框属性，一个表格可以thead、thbody甚至tfoot构成
 <table border="1">
   <caption>表格标题</caption>
@@ -73,6 +72,7 @@
    </dl>  
    ```
 6. 格式化标签：
+![](file:///C:/Users/10613/Desktop/13.png)
 7. 计算机输出标签：
 8. 引用标签：
 9. 头部标签：
