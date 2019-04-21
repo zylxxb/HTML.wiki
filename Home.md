@@ -121,16 +121,16 @@
    </html>
    ```
 ### 六. HTML 表单（此部分内容较多且时刻运用在网页设计中，如下拉列表、输入框、导航栏等，所以单独剃出来详解一下）
-1. <form> 元素：定义 HTML 表单，其属性包含如下：
-2. <input> 元素：最重要的表单属性，根据 type 属性可以定义多种表单类型 text (文本输入框)、password (密码输入框)、radio (单选框)、checkbox (复选框)、submit (提交按钮)、button (按钮)等。
+1. ```<form> 元素：定义 HTML 表单，其属性包含如下：```
+2. ```<input> 元素：最重要的表单属性，根据 type 属性可以定义多种表单类型 text (文本输入框)、password (密码输入框)、radio (单选框)、checkbox (复选框)、submit (提交按钮)、button (按钮)等。```
    a.文本输入框
    b.密码输入框
    c.单选框
    d.复选框
    e.提交按钮
    f.一般按钮
-   HTML5新增type输入类型：
-3. <select> 元素：下拉列表，<option> 表示列表项，添加 selected 属性表示默认首选项。
+   HTML5 新增 type 输入类型：
+3. ```<select> 元素：下拉列表，<option> 表示列表项，添加 selected 属性表示默认首选项。```
    ```
    <select name="cars">
      <option value="volvo">Volvo</option>
@@ -139,18 +139,18 @@
      <option value="audi">Audi</option>
      </select>
    ```
-4. <textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。
+4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
    ```
    <textarea name="message" rows="10" cols="30">
       文字区域......
    </textarea>
    ```
 
-5. <button> 元素：定义点击按钮，onclick 属性可以绑定点击事件。
+5. ```<button> 元素：定义点击按钮，onclick 属性可以绑定点击事件。```
    ```
    <button type="button" onclick="alert('Hello World!')">Click Me!</button>   
    ```
-6. <fieldset> 元素：组合表单数据，其中 <legend> 元素为 <fieldset> 元素定义标题。
+6. ```<fieldset> 元素：组合表单数据，其中 <legend> 元素为 <fieldset> 元素定义标题。```
    ```
    <form action="action_page.php">
       <fieldset>
@@ -164,7 +164,7 @@
         <input type="submit" value="Submit"></fieldset>
    </form> 
    ```
-7. <datalist> 元素：为 <input> 元素规定预定义选项列表。<input> 元素的 list 属性必须引用 <datalist> 元素的 id 属性。
+7. ```<datalist> 元素：为 <input> 元素规定预定义选项列表。<input> 元素的 list 属性必须引用 <datalist> 元素的 id 属性。```
    ```
    <form action="action_page.php">
       <input list="browsers">
