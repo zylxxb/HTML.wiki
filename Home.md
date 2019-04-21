@@ -153,6 +153,7 @@
    </textarea>
    ```
    ![](https://github.com/zylxxb/HTML/blob/master/textarea文本域.png)
+   
 5. ```<button> 元素：定义点击按钮，onclick 属性可以绑定点击事件。```
    ```
    <button type="button" onclick="alert('Hello World!')">Click Me!</button>   
