@@ -47,10 +47,6 @@
   </tfoot>
   </table>
 ```
-
-***
-
-![](https://github.com/zylxxb/HTML/blob/master/表格标签.png)
 5. 列表标签:(列表可以层层嵌套，列表子标签可以嵌套其他的标签元素) 
    a. 有序列表
    ```
@@ -76,7 +72,6 @@
    </dl>  
    ```
 6. 格式化标签：
-![](https://github.com/zylxxb/HTML/blob/master/datalist预定义选项列表.png)
 7. 计算机输出标签：
 8. 引用标签：
 9. 头部标签：
