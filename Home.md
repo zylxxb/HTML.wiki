@@ -72,7 +72,7 @@
    </dl>  
    ```
 6. 格式化标签：
-![](./Users/10613/Desktop/13.png)
+![](https://github.com/zylxxb/HTML/blob/master/datalist预定义选项列表.png)
 7. 计算机输出标签：
 8. 引用标签：
 9. 头部标签：
