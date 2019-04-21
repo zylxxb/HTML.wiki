@@ -122,13 +122,20 @@
    ```
 ### 六. HTML 表单（此部分内容较多且时刻运用在网页设计中，如下拉列表、输入框、导航栏等，所以单独剃出来详解一下）
 1. ```<form> 元素：定义 HTML 表单，其属性包含如下：```
+   ![](https://github.com/zylxxb/HTML/blob/master/form属性.png)
 2. ```<input> 元素：最重要的表单属性，根据 type 属性可以定义多种表单类型 text (文本输入框)、password (密码输入框)、radio (单选框)、checkbox (复选框)、submit (提交按钮)、button (按钮)等。```
    a.文本输入框
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：text.png)
    b.密码输入框
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：passworld.png)
    c.单选框
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：radio.png)
    d.复选框
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：checkbox.png)
    e.提交按钮
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：submit.png)
    f.一般按钮
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：button.png)
    HTML5 新增 type 输入类型：
 3. ```<select> 元素：下拉列表，<option> 表示列表项，添加 selected 属性表示默认首选项。```
    ```
@@ -139,13 +146,14 @@
      <option value="audi">Audi</option>
      </select>
    ```
+![](https://github.com/zylxxb/HTML/blob/master/select: 下拉列表.png)
 4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
    ```
    <textarea name="message" rows="10" cols="30">
       文字区域......
    </textarea>
    ```
-
+![](https://github.com/zylxxb/HTML/blob/master/textarea文本域.png)
 5. ```<button> 元素：定义点击按钮，onclick 属性可以绑定点击事件。```
    ```
    <button type="button" onclick="alert('Hello World!')">Click Me!</button>   
@@ -177,6 +185,8 @@
       </datalist> 
    </form>
    ```
+   ![](https://github.com/zylxxb/HTML/blob/master/datalist预定义选项列表.png)
+
 
 
 
