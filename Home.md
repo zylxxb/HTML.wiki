@@ -151,11 +151,11 @@
      <option value="audi">Audi</option>
      </select>
    ```
- 4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
+4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
    ```
-   <textarea name="message" rows="10" cols="30">
+    <textarea name="message" rows="10" cols="30">
       文字区域......
-   </textarea>
+    </textarea>
    ```
    ![](https://github.com/zylxxb/HTML/blob/master/textarea文本域.png)  
 5. ```<button> 元素：定义点击按钮，onclick 属性可以绑定点击事件。```
