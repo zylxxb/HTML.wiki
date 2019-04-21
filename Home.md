@@ -15,8 +15,8 @@
 1. 文本标签：```(<h1>—<h6>)标题大小、<i>标签、<p文>本段落、<span>文本容器、<br>换行符、<!--**注释**-->```
 2. 链接标签：```<a href="_url_" name="_锚_" target="_blank(_跳转到新的标签页_)">https://www.baidu.com</a>```
 3. 图像标签：```<img src="_url_" alt="_替代文本(属性)_">```
-4. 表格标签：
-``` boder为表格边框属性，一个表格可以thead、thbody甚至tfoot构成
+4. 表格标签：boder为表格边框属性，一个表格可以thead、thbody甚至tfoot构成
+```
 <table border="1">
   <caption>表格标题</caption>
   <thead>
@@ -76,8 +76,8 @@
 8. 引用标签：
 9. 头部标签：
 ### 三.常用HTML属性
-1. 背景颜色（Bgcolor）
-   ``` 颜色不同书写方式；六进制数、RGB 值或颜色名
+1. 背景颜色（Bgcolor）：颜色不同书写方式；六进制数、RGB 值或颜色名
+   ```    
    <body bgcolor="#000000">
    <body bgcolor="rgb(0,0,0)">
    <body bgcolor="black"> 
