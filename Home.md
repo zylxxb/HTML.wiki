@@ -131,7 +131,7 @@
  * 密码输入框
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型%EF%BC%9Apassword.png)
  * 单选框
-   ![](https://github.com/zylxxb/HTML/blob/master/输出类型%EF%BC%9Aradio.png)
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型%EF%BC%9Aradio.png)
  * 复选框
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型%EF%BC%9Acheckbox.png)
  * 提交按钮
