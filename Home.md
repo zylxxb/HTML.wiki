@@ -146,8 +146,7 @@
      <option value="audi">Audi</option>
      </select>
    ```
-   https://github.com/zylxxb/HTML/blob/master/select：下拉列表.png
-4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
+ 4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
    ```
    <textarea name="message" rows="10" cols="30">
       文字区域......
