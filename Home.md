@@ -48,21 +48,21 @@
   </table>
 ```
 5. 列表标签:(列表可以层层嵌套，列表子标签可以嵌套其他的标签元素)、
- * a.有序列表
+ * 有序列表
    ```
    <ol>
      <li>Coffee</li>
      <li>Milk</li>
    </ol>
    ```
- * b.有序列表
+ * 有序列表
    ```
    <ul>
      <li>Coffee</li>
      <li>Milk</li>
    </ul>
    ```
- * c.自定义列表
+ * 自定义列表
    ```
    <dl>
      <dt>Coffee</dt>
@@ -124,22 +124,22 @@
 1. ```<form> 元素：定义 HTML 表单，其属性包含如下：```
    ![](https://github.com/zylxxb/HTML/blob/master/form属性.png)
 2. ```<input> 元素：最重要的表单属性，根据 type 属性可以定义多种表单类型 text (文本输入框)、password (密码输入框)、radio (单选框)、checkbox (复选框)、submit (提交按钮)、button (按钮)等。```
-   a.文本输入框  
+ * 文本输入框  
    ***
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：text.png)
-   b.密码输入框
+ * 密码输入框
    ***
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：passworld.png)
-   c.单选框
+ * 单选框
    ***
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：radio.png)
-   d.复选框
+ * 复选框
    ***
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：checkbox.png)
-   e.提交按钮
+ * 提交按钮
    ***
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：submit.png)
-   f.一般按钮
+ * 一般按钮
    ***
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：button.png)
    HTML5 新增 type 输入类型：
