@@ -146,14 +146,14 @@
      <option value="audi">Audi</option>
      </select>
    ```
-![](https://github.com/zylxxb/HTML/blob/master/select: 下拉列表.png)
+   https://github.com/zylxxb/HTML/blob/master/select%EF%BC%9A下拉列表.png
 4. ```<textarea> 元素: 定义多行输入字段(文本域)，rows、cols定义行和高，内容大于指定区域则出现scroll滚动栏。```
    ```
    <textarea name="message" rows="10" cols="30">
       文字区域......
    </textarea>
    ```
-![](https://github.com/zylxxb/HTML/blob/master/textarea文本域.png)
+   ![](https://github.com/zylxxb/HTML/blob/master/textarea文本域.png)
 5. ```<button> 元素：定义点击按钮，onclick 属性可以绑定点击事件。```
    ```
    <button type="button" onclick="alert('Hello World!')">Click Me!</button>   
