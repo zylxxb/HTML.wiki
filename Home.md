@@ -47,6 +47,7 @@
   </tfoot>
   </table>
 ```
+![](https://github.com/zylxxb/HTML/blob/master/表格标签.png)
 5. 列表标签:(列表可以层层嵌套，列表子标签可以嵌套其他的标签元素) 
    a. 有序列表
    ```
