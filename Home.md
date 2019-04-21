@@ -124,11 +124,16 @@
 1. ```<form> 元素：定义 HTML 表单，其属性包含如下：```
    ![](https://github.com/zylxxb/HTML/blob/master/form属性.png)
 2. ```<input> 元素：最重要的表单属性，根据 type 属性可以定义多种表单类型 text (文本输入框)、password (密码输入框)、radio (单选框)、checkbox (复选框)、submit (提交按钮)、button (按钮)等。```
- * 文本输入框  
+ * 文本输入框 
+ 
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：text.png)
+
  * 密码输入框
+
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：passworld.png)
+
  * 单选框
+
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：radio.png)
  * 复选框
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：checkbox.png)
