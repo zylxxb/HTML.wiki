@@ -127,11 +127,11 @@
  * 文本输入框 
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：text.png)
  * 密码输入框
-   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：passworld.png)
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型%EF%BC%9Apassword.png)
  * 单选框
-   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：radio.png)
+   ![](https://github.com/zylxxb/HTML/blob/master/输出类型%EF%BC%9Aradio.png)
  * 复选框
-   ![](https://github.com/zylxxb/HTML/blob/master/输入类型：checkbox.png)
+   ![](https://github.com/zylxxb/HTML/blob/master/输入类型%EF%BC%9Acheckbox.png)
  * 提交按钮
    ![](https://github.com/zylxxb/HTML/blob/master/输入类型：submit.png)
  * 一般按钮
